@@ -1,2 +1,2 @@
-# Lumina audio
+# Lumina Audio
 landingpage case
